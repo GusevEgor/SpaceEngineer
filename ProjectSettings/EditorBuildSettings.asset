@@ -14,6 +14,16 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Level1.unity
     guid: d1c2a2e51ad44ea408839d20bbd80d83
+  - enabled: 1
+    path: Assets/Level2.unity
+    guid: 1f482815c5bc4cc409e760eabb4718e5
+  - enabled: 1
+    path: Assets/Level3.unity
+    guid: 9c19d4f8032593849b10f45c61a46a77
+  - enabled: 1
+    path: Assets/Final.unity
+    guid: b89b97971976601418f30d2caa69ed0d
   m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

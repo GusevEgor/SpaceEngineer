@@ -1,16 +1,17 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class MainMenu : MonoBehaviour
 {
     public void StartGame()
     {
-        Debug.Log("START BUTTON WORKS");
-        SceneManager.LoadScene("Level1");
+        SceneFlowController.StartNewGame();
     }
 
     public void ExitGame()
     {
+#if UNITY_EDITOR
+        Debug.Log("Exit requested. Application.Quit works in player builds.");
+#endif
         Application.Quit();
     }
 }
